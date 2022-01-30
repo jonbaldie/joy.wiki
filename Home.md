@@ -11,7 +11,7 @@ joy:
     restart: always
 ```
 
-The image defines 9001 as an exposed port, and since I add the service into my existing Docker network, the nginx service in that network can connect to it without the need to globally expose a port from my production server.
+The image defines 9001 as an exposed port, and since I added the service into my existing Docker network, the nginx service in that network connected to it without the need to globally expose a random port on my production server.
 
 I added `tty: true` because I found that `joy server` complained about not having TTY when ran as a non-interactive container command as defined above. Thankfully that `tty: true` setting fixed it, and nginx seems happy too!
 
