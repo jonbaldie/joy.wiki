@@ -1,4 +1,4 @@
-I created this Docker image because I found that the official repository's recommended Docker configuration to be less than optimal. It recommends opening the ports to the Joy container at host level, which is completely unnecessary.
+I created this Docker image because I found the official repository's recommended Docker configuration to be less than optimal. It recommends opening the ports to the Joy container at host level, which is completely unnecessary.
 
 Here's how I got my Joy container working in production. This is a snippet from the entry for Joy I added to my existing docker-compose.yml file (note that this is obviously not the complete file):
 
